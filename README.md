@@ -8,7 +8,7 @@
 
 ## Usage
 
-Install dependencies with `npm install` before running the following scripts.
+Use Node.js 26 (`nvm use`) and install dependencies with `npm ci` before running the following scripts.
 
 - `npm run dev[:target]` Local development server
 - `npm run build[:target]` Production build
